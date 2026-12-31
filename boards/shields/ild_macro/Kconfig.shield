@@ -1,0 +1,7 @@
+def_bool $(shields_list_contains,ild_macro)
+
+// config SHIELD_ILD_SPLIT_LEFT
+//     def_bool $(shields_list_contains,ild_split_left)
+
+// config SHIELD_ILD_SPLIT_RIGHT
+//     def_bool $(shields_list_contains,ild_split_right)

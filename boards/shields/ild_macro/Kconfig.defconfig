@@ -1,0 +1,7 @@
+config ZMK_KEYBOARD_NAME
+    default "ild_macro"
+config ZMK_SPLIT
+    default n
+
+
+

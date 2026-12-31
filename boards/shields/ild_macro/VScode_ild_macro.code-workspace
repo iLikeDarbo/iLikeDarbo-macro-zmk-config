@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../../../../../click2go/click2go_arduino"
+		},
+		{
+			"name": "PT_mqtt_PlatIO_2020_0331",
+			"path": "../../../../../../../../../esp8266/arduino/PT_mqtt_PlatIO/PT_mqtt_PlatIO_2020_0331"
+		},
+		{
+			"path": "../../../.."
+		}
+	],
+	"settings": {}
+}

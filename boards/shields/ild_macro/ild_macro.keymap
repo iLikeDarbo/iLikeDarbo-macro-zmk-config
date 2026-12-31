@@ -1,0 +1,55 @@
+// This file was generated from a template. Edit it to match your keyboard.
+// See https://zmk.dev/docs/development/hardware-integration/new-shield for more instructions.
+
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+#include <dt-bindings/zmk/bt.h>  //see https://zmk.dev/docs/keymaps/behaviors/bluetooth
+#include <dt-bindings/zmk/outputs.h>  //see https://zmk.dev/docs/keymaps/behaviors/outputs
+
+/ {
+    // Define a default keymap here.
+    // See https://zmk.dev/docs/development/hardware-integration/new-shield#default-keymap.
+    // https://zmk.dev/docs/keymaps
+
+    // LC(C) = LEFT_CONTROL + C
+    //see https://zmk.dev/docs/keymaps/modifiers#modifier-functions
+
+    keymap {
+        compatible = "zmk,keymap";
+
+        default_layer {
+            display-name = "Default Layer";  //layer 0
+            bindings = <
+                &kp UP  &kp DOWN  &kp LEFT  &kp RIGHT  &mo 1
+            >;
+        };
+        number_layer {
+            display-name = "Number Layer";  //layer 1
+            bindings = <
+                &kp A  &kp S  &kp D  &kp F  &none
+            >;
+        };
+    };
+
+    combos {  //key position corresponds to number in keymap, Q=0
+        compatible = "zmk,combos";
+        combo_BT_CLR {
+            timeout-ms = <50>;
+            key-positions = <0 3>;  //up - right
+            bindings = <&bt BT_CLR>;
+        };
+        combo_BT_NXT {
+            timeout-ms = <50>;
+            key-positions = <0 2>;  //up-left
+            bindings = <&bt BT_NXT>;
+        };
+        combo_studio_unlock {
+            timeout-ms = <50>;
+            key-positions = <0 9>;  //Q - P
+            bindings = <&studio_unlock>;
+        };
+        
+    };
+};
+
+

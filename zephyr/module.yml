@@ -1,3 +1,7 @@
+# Give your module a name
+name: ild_macro
+#zmk-keyboard-ilikedarbo_split
 build:
   settings:
+    # Folder containing a "boards" folder (. = root)
     board_root: .
