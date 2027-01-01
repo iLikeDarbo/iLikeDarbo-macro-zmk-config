@@ -28,7 +28,7 @@
         number_layer {
             display-name = "Copy-Paste Layer";  //layer 1
             bindings = <
-                &mt LCTRL E  &kp X  &kp C  &kp V  &none
+                &kp LC(Z)  &kp LC(X)  &kp LC(C)  &kp LC(V)  &none
             >;
         };
     };
