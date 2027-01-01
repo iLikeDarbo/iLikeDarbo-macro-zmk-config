@@ -20,13 +20,13 @@
         default_layer {
             display-name = "Default Layer";  //layer 0
             bindings = <
-                &kp UP  &kp DOWN  &kp LEFT  &kp RIGHT  &mo 1
+                &kp S  &mkp RCLK  &kp LSHIFT  &kp LALT  &mo 1
             >;
         };
         number_layer {
             display-name = "Number Layer";  //layer 1
             bindings = <
-                &kp A  &kp S  &kp D  &kp F  &none
+                &mt LCTRL E  &kp X  &kp C  &kp V  &none
             >;
         };
     };
@@ -35,20 +35,16 @@
         compatible = "zmk,combos";
         combo_BT_CLR {
             timeout-ms = <50>;
-            key-positions = <0 3>;  //up - right
+            key-positions = <0 1 3>;  //up - right
             bindings = <&bt BT_CLR>;
+            layers = <0>;
         };
         combo_BT_NXT {
             timeout-ms = <50>;
-            key-positions = <0 2>;  //up-left
+            key-positions = <0 2 3>;  //up-left
             bindings = <&bt BT_NXT>;
-        };
-        combo_studio_unlock {
-            timeout-ms = <50>;
-            key-positions = <0 9>;  //Q - P
-            bindings = <&studio_unlock>;
-        };
-        
+            layers = <0>;
+        };     
     };
 };
 
